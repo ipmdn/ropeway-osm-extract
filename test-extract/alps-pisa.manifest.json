@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "osmDataDate": "2026-10-26T08:48:40Z",
+  "generatedAtUnix": 1796392461,
+  "waysBeforeMerge": 6,
+  "linesAfterMerge": 3,
+  "stationCount": 2,
+  "pylonCount": 14,
+  "uncompressedSizeBytes": 1492,
+  "compressedSizeBytes": 931,
+  "sha256": "427af812d5a09767d1825c23c1b9b72a8cee55a037f619ad4fa194558f7d8915",
+  "file": "alps-pisa.rtox.gz",
+  "source_files": [
+    "docs/Analisi_Q15_OSM/osm-rosskopf.json",
+    "docs/Analisi_Q15_OSM/osm-pisa.json"
+  ]
+}

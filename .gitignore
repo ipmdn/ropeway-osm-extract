@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.rtox.gz
+!test-extract/*.rtox.gz
+manifest.json
+lines-report.json
+previous-manifest.json

@@ -1,0 +1,267 @@
+{
+ "osm3s": {
+  "timestamp_osm_base": "2026-10-26T08:46:35Z",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+ },
+ "generator": "Overpass API 0.7.62.11 87bfad18",
+ "note": "Subset of the Overpass response: only the elements used by the analysis; tags removed:  (repository rule: no references to companies).",
+ "elements": [
+  {
+   "type": "way",
+   "id": 170481021,
+   "bounds": {
+    "minlat": 46.904197,
+    "minlon": 11.3980798,
+    "maxlat": 46.9127079,
+    "maxlon": 11.42965
+   },
+   "nodes": [
+    447031896,
+    4823572428,
+    4823572436,
+    4823572426,
+    4823572429,
+    4823572427,
+    4823572432,
+    4823572438,
+    4823568020,
+    4823568017,
+    4823572437,
+    4823572422,
+    4823572431,
+    4823572433,
+    4823568019,
+    12160592173
+   ],
+   "geometry": [
+    {
+     "lat": 46.904197,
+     "lon": 11.42965
+    },
+    {
+     "lat": 46.9043099,
+     "lon": 11.4292433
+    },
+    {
+     "lat": 46.9047412,
+     "lon": 11.4276314
+    },
+    {
+     "lat": 46.9055454,
+     "lon": 11.4246486
+    },
+    {
+     "lat": 46.9063909,
+     "lon": 11.4215312
+    },
+    {
+     "lat": 46.9068812,
+     "lon": 11.4196833
+    },
+    {
+     "lat": 46.9080344,
+     "lon": 11.4154039
+    },
+    {
+     "lat": 46.9081988,
+     "lon": 11.4148065
+    },
+    {
+     "lat": 46.9092071,
+     "lon": 11.4110662
+    },
+    {
+     "lat": 46.9098641,
+     "lon": 11.4086293
+    },
+    {
+     "lat": 46.9108476,
+     "lon": 11.4049807
+    },
+    {
+     "lat": 46.9113719,
+     "lon": 11.4030361
+    },
+    {
+     "lat": 46.9117338,
+     "lon": 11.4016935
+    },
+    {
+     "lat": 46.9125616,
+     "lon": 11.3986227
+    },
+    {
+     "lat": 46.9125844,
+     "lon": 11.398538
+    },
+    {
+     "lat": 46.9127079,
+     "lon": 11.3980798
+    }
+   ],
+   "tags": {
+    "aerialway": "gondola",
+    "aerialway:capacity": "2400",
+    "aerialway:duration": "8",
+    "aerialway:heating": "no",
+    "aerialway:occupancy": "10",
+    "bicycle": "yes",
+    "layer": "1",
+    "name": "Rosskopf",
+    "oneway": "no"
+   }
+  },
+  {
+   "type": "node",
+   "id": 447031896,
+   "lat": 46.904197,
+   "lon": 11.42965,
+   "tags": {
+    "aerialway": "station",
+    "aerialway:access": "both",
+    "aerialway:summer:access": "both",
+    "name": "Rosskopf",
+    "public_transport": "station"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4823568017,
+   "lat": 46.9098641,
+   "lon": 11.4086293,
+   "tags": {
+    "aerialway": "pylon"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4823568019,
+   "lat": 46.9125844,
+   "lon": 11.398538,
+   "tags": {
+    "aerialway": "pylon"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4823568020,
+   "lat": 46.9092071,
+   "lon": 11.4110662,
+   "tags": {
+    "aerialway": "pylon"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4823572422,
+   "lat": 46.9113719,
+   "lon": 11.4030361,
+   "tags": {
+    "aerialway": "pylon"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4823572426,
+   "lat": 46.9055454,
+   "lon": 11.4246486,
+   "tags": {
+    "aerialway": "pylon"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4823572427,
+   "lat": 46.9068812,
+   "lon": 11.4196833,
+   "tags": {
+    "aerialway": "pylon"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4823572428,
+   "lat": 46.9043099,
+   "lon": 11.4292433,
+   "tags": {
+    "aerialway": "pylon"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4823572429,
+   "lat": 46.9063909,
+   "lon": 11.4215312,
+   "tags": {
+    "aerialway": "pylon"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4823572431,
+   "lat": 46.9117338,
+   "lon": 11.4016935,
+   "tags": {
+    "aerialway": "pylon"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4823572432,
+   "lat": 46.9080344,
+   "lon": 11.4154039,
+   "tags": {
+    "aerialway": "pylon"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4823572433,
+   "lat": 46.9125616,
+   "lon": 11.3986227,
+   "tags": {
+    "aerialway": "pylon"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4823572436,
+   "lat": 46.9047412,
+   "lon": 11.4276314,
+   "tags": {
+    "aerialway": "pylon"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4823572437,
+   "lat": 46.9108476,
+   "lon": 11.4049807,
+   "tags": {
+    "aerialway": "pylon"
+   }
+  },
+  {
+   "type": "node",
+   "id": 4823572438,
+   "lat": 46.9081988,
+   "lon": 11.4148065,
+   "tags": {
+    "aerialway": "pylon"
+   }
+  },
+  {
+   "type": "node",
+   "id": 12160592173,
+   "lat": 46.9127079,
+   "lon": 11.3980798,
+   "tags": {
+    "aerialway": "station",
+    "aerialway:access": "both",
+    "aerialway:summer:access": "both",
+    "name": "Rosskopf",
+    "public_transport": "station"
+   }
+  }
+ ]
+}
