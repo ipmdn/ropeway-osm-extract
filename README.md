@@ -4,6 +4,8 @@ A generator for a compact, offline, binary extract of ropeway infrastructure (ae
 funiculars) from OpenStreetMap — meant for apps or tools that need to look up a cable car line, its
 stations and pylons without querying Overpass at runtime.
 
+Contact: ipmdn@icloud.com
+
 ## What it produces
 
 A `.rtox.gz` file: a compact, versioned, little-endian binary format (see the docstring in
@@ -24,8 +26,7 @@ every generated `.rtox` file (`format.py`'s `attribution` field) — an extract 
 this README still carries its own attribution. See [`LICENSE-DATA.md`](LICENSE-DATA.md) for the
 full ODbL summary and what it requires of anyone redistributing a derived extract like this one.
 
-The code in this repository (the generator itself) does not yet have a chosen license — that
-decision is pending.
+The code in this repository (the generator itself) is under the [MIT license](LICENSE).
 
 ## Usage
 
