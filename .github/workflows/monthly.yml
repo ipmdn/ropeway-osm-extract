@@ -4,6 +4,13 @@ on:
   schedule:
     # 03:17 UTC on the 1st of every month: an off-peak hour for both GitHub Actions and Overpass.
     - cron: "17 3 1 * *"
+    # Giro B (13/12/2026): day 1's own first run failed once already, transiently, when Overpass
+    # refused every request from a GitHub Actions runner's shared IP. Two backup runs, same hour,
+    # on day 2 and day 3 — each is a genuine retry (not a duplicate): "Check this month's release"
+    # below makes every one of them do nothing at all once day 1 (or an earlier backup) already
+    # published this month's release.
+    - cron: "17 3 2 * *"
+    - cron: "17 3 3 * *"
   workflow_dispatch: {}
 
 permissions:
@@ -15,32 +22,54 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Check this month's release
+        id: month
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          this_month=$(date -u +%Y-%m)
+          existing=$(gh release list --repo "${{ github.repository }}" --limit 100 \
+            --json tagName --jq ".[] | select(.tagName | startswith(\"$this_month-\")) | .tagName" | head -n1)
+          if [ -n "$existing" ]; then
+            echo "Release $existing already published for $this_month — nothing to do."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/setup-python@v5
+        if: steps.month.outputs.skip != 'true'
         with:
           python-version: "3.12"
 
       - name: Generator tests
+        if: steps.month.outputs.skip != 'true'
         run: python3 -m unittest test_generate -v
 
       - name: Fetch previous manifest (if any release exists yet)
+        if: steps.month.outputs.skip != 'true'
         run: |
           curl -fsSL -o previous-manifest.json \
             "https://github.com/${{ github.repository }}/releases/latest/download/manifest.json" \
             || echo '{}' > previous-manifest.json
 
       - name: Generate world extract
+        if: steps.month.outputs.skip != 'true'
         run: |
           python3 generate.py --source overpass \
             --out world.rtox.gz --manifest manifest.json --lines-report lines-report.json
 
       - name: Pre-publish checks
+        if: steps.month.outputs.skip != 'true'
         run: python3 check_before_publish.py manifest.json previous-manifest.json lines-report.json
 
       - name: Determine release tag
+        if: steps.month.outputs.skip != 'true'
         id: tag
         run: echo "tag=$(date -u +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
 
       - name: Publish release
+        if: steps.month.outputs.skip != 'true'
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.tag.outputs.tag }}
