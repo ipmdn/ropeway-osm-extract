@@ -24,8 +24,8 @@ every generated `.rtox` file (`format.py`'s `attribution` field) — an extract 
 this README still carries its own attribution. See [`LICENSE-DATA.md`](LICENSE-DATA.md) for the
 full ODbL summary and what it requires of anyone redistributing a derived extract like this one.
 
-The code in this repository (the generator itself) does not yet have a chosen license — see the
-open issue/discussion in this repository for the proposal under consideration.
+The code in this repository (the generator itself) does not yet have a chosen license — that
+decision is pending.
 
 ## Usage
 
